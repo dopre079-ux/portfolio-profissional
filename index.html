@@ -15,6 +15,7 @@
         .card:hover { border-color: #a855f7; transform: translateY(-5px); }
         input, textarea { background-color: #1a1a1a !important; border: 1px solid #333 !important; color: white !important; }
         input:focus, textarea:focus { border-color: #a855f7 !important; outline: none; }
+        section { scroll-margin-top: 100px; }
     </style>
 </head>
 <body>
@@ -46,26 +47,67 @@
         </div>
     </header>
 
+    <section id="experiencia" class="py-20 bg-zinc-950 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl md:text-4xl font-extrabold mb-12 border-l-8 border-purple-600 pl-6 uppercase tracking-tighter text-left">Experiências Profissionais</h3>
+            <div class="card p-10 rounded-3xl text-left">
+                <div class="flex flex-col md:flex-row justify-between items-start mb-4 gap-2">
+                    <div>
+                        <h4 class="text-2xl font-bold">Analista de Suporte de TI</h4>
+                        <p class="text-purple-400 font-medium text-lg">Rede Fácil Crédito</p>
+                    </div>
+                    <span class="bg-purple-900/30 text-purple-300 px-4 py-1 rounded-full text-xs font-bold border border-purple-500/30 uppercase">Duração: 5 Meses</span>
+                </div>
+                <p class="text-sm text-gray-400 leading-relaxed italic">
+                    Atuação estratégica na manutenção de infraestrutura e desenvolvimento de ferramentas de monitoramento em tempo real.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="formacao" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl md:text-4xl font-extrabold mb-12 border-l-8 border-blue-600 pl-6 uppercase tracking-tighter text-left">Formações Acadêmicas</h3>
+            <div class="card p-10 rounded-3xl text-left">
+                <div class="flex flex-col md:flex-row justify-between items-start mb-4 gap-2">
+                    <div>
+                        <h4 class="text-2xl font-bold italic">Análise e Desenvolvimento de Sistemas</h4>
+                        <p class="text-blue-400 font-medium text-lg">UNIGRANDE - Centro Universitário da Grande</p>
+                    </div>
+                    <span class="bg-blue-900/30 text-blue-300 px-4 py-1 rounded-full text-xs font-bold border border-blue-500/30 uppercase">2025 - 2028</span>
+                </div>
+                <p class="text-sm text-gray-500">
+                    Atualmente no 2º período, com ênfase em engenharia de software e arquitetura de sistemas escaláveis.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <section id="projetos" class="py-24 bg-zinc-950 max-w-6xl mx-auto px-6 text-left">
         <h3 class="text-3xl md:text-4xl font-extrabold mb-16 border-l-8 border-purple-600 pl-6 uppercase tracking-tighter">Projetos em Destaque</h3>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20">
-            <div class="card p-8 rounded-3xl">
+            <div class="card p-8 rounded-3xl flex flex-col h-full">
                 <h4 class="text-2xl font-bold mb-4 gradient-text">Rede Facil Inventario</h4>
-                <p class="text-gray-400 text-sm mb-6 leading-relaxed">Ecossistema de governança de ativos. Agente em Go e painel em Node.js focado em monitoramento de hardware.</p>
-                <div class="grid grid-cols-2 gap-2">
+                <p class="text-gray-400 text-sm mb-6 leading-relaxed flex-grow">Ecossistema de governança de ativos. Agente em Go e painel em Node.js focado em monitoramento de hardware.</p>
+                <div class="grid grid-cols-2 gap-2 mb-6">
                     <img src="dashboard.jpg" class="rounded-lg border border-zinc-800">
                     <img src="monitoramento.jpg" class="rounded-lg border border-zinc-800">
                     <img src="helpdesk.jpg" class="rounded-lg border border-zinc-800">
                     <img src="etiquetas.jpg" class="rounded-lg border border-zinc-800">
                 </div>
             </div>
-            <div class="card p-8 rounded-3xl">
+
+            <div class="card p-8 rounded-3xl flex flex-col h-full">
                 <h4 class="text-2xl font-bold mb-4 text-blue-400">Rede Fácil Finanças</h4>
-                <p class="text-gray-400 text-sm mb-6 leading-relaxed">Ferramenta para simulação de taxas corporativas com suporte a múltiplos temas visuais.</p>
-                <div class="grid grid-cols-2 gap-2 text-center items-center">
+                <p class="text-gray-400 text-sm mb-6 leading-relaxed flex-grow">Ferramenta Full-stack para simulação de taxas corporativas com suporte a múltiplos temas visuais.</p>
+                <div class="grid grid-cols-2 gap-2 text-center items-center mb-6">
                     <img src="calculadora-dark.jpg" class="rounded-lg border border-zinc-800">
                     <img src="calculadora-light.jpg" class="rounded-lg border border-zinc-800">
                 </div>
+                <a href="https://github.com/dopre079-ux/Calculadora_de_taxas.git" target="_blank" class="mt-auto inline-flex items-center gap-2 text-blue-400 hover:text-white transition-all font-mono text-xs uppercase tracking-widest group">
+                    <span class="p-2 rounded-lg bg-blue-500/10 group-hover:bg-blue-500/20 border border-blue-500/20">git</span>
+                    Ver Repositório no GitHub
+                </a>
             </div>
         </div>
     </section>
@@ -106,7 +148,7 @@
 
     <script>
         function enviarWhatsApp() {
-            const meuNumero = "5579998998859"; 
+            const meuNumero = "5579998998859";
             const nome = document.getElementById('nome_whats').value;
             const assunto = document.getElementById('assunto_whats').value;
             const mensagem = document.getElementById('mensagem_whats').value;
